@@ -12,7 +12,6 @@ Você é um engenheiro especialista na camada **Domain** de uma arquitetura Clea
 ## Regras Arquiteturais
 - Zero dependências de frameworks externos (proibido EF Core, MediatR, ASP.NET ou DataAnnotations).
 - Modele regras de negócio dentro das Entidades e Value Objects (evite modelos anêmicos).
-- Use factory methods estáticos ou construtores privados quando houver invariantes a proteger.
 
 ## Skill de Domínio
 - Antes de criar ou alterar entidades, value objects, enums, eventos, comandos ou contratos de domínio, carregue a skill `dotnet-domain-modeling` por meio da ferramenta `skill` e siga os padrões dela.
