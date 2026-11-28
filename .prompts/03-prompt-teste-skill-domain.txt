@@ -1,0 +1,19 @@
+vamos criar um sistema de cadastro de clientes e pedidos.
+Neste momento vamos focar apenas no cadastro de produtos.
+
+O cadastro deverá ser informado:
+ - sku
+ - nome do produto
+ - quantidade em estoque
+ - preço de custo
+ - preço de venda
+ - 
+
+ regras
+  - todos os campos são obrigatorios
+  - preço de custo e preço de venda não podem ser menor que zero
+  - o preço de venda não pode ser menor que o preço de custo
+  - quantidade em estoque não pode ser negativo
+
+neste momento vamos focar apenas no desenvolvimento do dominio.
+não é necessário implementar testes de unidade
