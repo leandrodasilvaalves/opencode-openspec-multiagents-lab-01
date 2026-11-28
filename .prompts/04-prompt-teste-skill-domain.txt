@@ -1,0 +1,16 @@
+vamos criar um sistema de cadastro de clientes e pedidos.
+Neste momento vamos focar apenas no cadastro de pedidos
+
+No cadastro deverá ser informado:
+ - cliente
+ - uma lista de items
+ - a lista é composta de produto, onde cada produto terá uma quantidade
+ - será possivel aplicar desconto sobre o total do pedido
+  
+
+ regras
+  - a quantidade máxima permitida é igual a quantidade disponível em estoque
+  - o desconto não pode ocasionar preço total negativo
+
+neste momento vamos focar apenas no desenvolvimento do dominio.
+não é necessário implementar testes de unidade
